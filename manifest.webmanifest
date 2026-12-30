@@ -1,0 +1,4 @@
+{"name":"Love Meet","short_name":"Love Meet","description":"A fan-made remake of a parody dating site. Every match is a game character.","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#a93a86","theme_color":"#a93a86","icons":[
+{"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+{"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
